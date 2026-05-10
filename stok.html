@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Stok Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="renderStok()">
+    <nav><a href="dashboard.html">Kembali ke Dashboard</a></nav>
+    <div class="container">
+        <h2>Informasi Stok Bahan Ajar</h2>
+        <button onclick="addStokRow()">+ Tambah Stok Baru</button>
+        <table id="stokTable">
+            <thead>
+                <tr>
+                    <th>Cover</th>
+                    <th>Kode Barang</th>
+                    <th>Nama Barang</th>
+                    <th>Stok</th>
+                </tr>
+            </thead>
+            <tbody id="stokBody"></tbody>
+        </table>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
